@@ -69,3 +69,7 @@ Image construite avec `docker build -t hello-server:v3 .`.
 | Sans fournir `GREETING` sur le port 8085 | La réponse : `Bonjour depuis la machine 2d4b3f9bb0d3 !`. |
 | Publication automatique avec `-P` | `docker port` indique le port `32768` sur mon PC. |
 | Vérification avec `docker inspect` | Les conteneurs ont respectivement `GREETING=Bonjour` et `GREETING=Salam`. |
+
+Image publiée sur Docker Hub : `niamalaa/hello-server:v3`
+
+L’image v3 a été testée avec GREETING=Bonjour, GREETING=Salam et sans valeur fournie au démarrage, avec Bonjour comme message par défaut. Elle a aussi été publiée sur Docker Hub.
