@@ -66,6 +66,6 @@ Image construite avec `docker build -t hello-server:v3 .`.
 |---|---|
 | `GREETING=Bonjour` sur le port 8083 | La réponse commence par `Bonjour`. |
 | `GREETING=Salam` sur le port 8084 | La réponse commence par `Salam`. |
-| Sans fournir `GREETING` sur le port 8085 | La réponse commence par `[message affiché]`. |
-| Publication automatique avec `-P` | `docker port` indique le port `[port affiché]` sur mon PC. |
+| Sans fournir `GREETING` sur le port 8085 | La réponse : `Bonjour depuis la machine 2d4b3f9bb0d3 !`. |
+| Publication automatique avec `-P` | `docker port` indique le port `32768` sur mon PC. |
 | Vérification avec `docker inspect` | Les conteneurs ont respectivement `GREETING=Bonjour` et `GREETING=Salam`. |
