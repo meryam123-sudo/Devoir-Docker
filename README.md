@@ -73,3 +73,12 @@ Image construite avec `docker build -t hello-server:v3 .`.
 Image publiée sur Docker Hub : `niamalaa/hello-server:v3`
 
 L’image v3 a été testée avec GREETING=Bonjour, GREETING=Salam et sans valeur fournie au démarrage, avec Bonjour comme message par défaut. Elle a aussi été publiée sur Docker Hub.
+
+Le serveur lancé avec Docker Compose répond avec Salam sur le port 8087. Après avoir recréé le conteneur, le fichier /data/preuve.txt contient toujours test-volume
+
+## Partie 8 — Docker Compose et volumes
+
+- Le serveur lancé avec Docker Compose répond `Salam` sur le port `8087`.
+- Après `docker compose down` puis `docker compose up -d`, le fichier
+  `/data/preuve.txt` contient toujours `test-volume`. Le volume nommé
+  `hello-data` a conservé le fichier entre les deux conteneurs.
