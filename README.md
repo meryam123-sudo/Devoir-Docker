@@ -50,10 +50,22 @@ Application accessible sur http://localhost:8081
 - Questions Q1 a Q16
 - Tableau de bilan des versions mono a v3
 
-### Personne 2
+### Niama
 
 - Partie 5 : Securite et surveillance
 - Partie 6 : Publication sur Docker Hub
 - Partie 7 : Finalisation du bilan
 - Partie 8 : Volumes et Docker Compose
 - Questions Q17 a Q26
+
+## Tests de l’image hello-server:v3 — Niama
+
+Image construite avec `docker build -t hello-server:v3 .`.
+
+| Test | Résultat observé |
+|---|---|
+| `GREETING=Bonjour` sur le port 8083 | La réponse commence par `Bonjour`. |
+| `GREETING=Salam` sur le port 8084 | La réponse commence par `Salam`. |
+| Sans fournir `GREETING` sur le port 8085 | La réponse commence par `[message affiché]`. |
+| Publication automatique avec `-P` | `docker port` indique le port `[port affiché]` sur mon PC. |
+| Vérification avec `docker inspect` | Les conteneurs ont respectivement `GREETING=Bonjour` et `GREETING=Salam`. |
