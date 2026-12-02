@@ -108,3 +108,9 @@ Q24. Le service fr correspond à docker run -d -p 8081:8080 niamalaa/hello-serve
 Q25. Le service ar répond Salam depuis la machine 06d85cc29fad !. Docker Compose permet à fr de joindre ar par son nom sur le réseau devoir-docker_default. La requête utilise le port interne 8080. Le port publié 8082 n’a pas servi.
 
 Q26. Après docker compose down puis docker compose up -d, les anciennes lignes du journal sont toujours présentes. Les nouvelles affichent le nom de machine 2cdf1a5be26f au lieu de a607d227da84, ce qui montre que le conteneur fr a été recréé. Le volume devoir-docker_journal a conservé le fichier /data/log.txt. Avec docker compose down -v, ce volume et son journal seraient supprimés. Au prochain démarrage, un nouveau journal serait créé.
+
+partie 7
+
+| v3 | ENTRYPOINT + CMD | 295 MB (DISK USAGE) | 7 | root (par défaut) | Aucun |
+
+v4 vide
